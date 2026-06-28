@@ -1,0 +1,27 @@
+{
+  "name": "ts-template",
+  "private": true,
+  "type": "module",
+  "module": "index.ts",
+  "scripts": {
+    "prepare": "husky",
+    "lint": "run-s lint:oxlint",
+    "lint:fix": "run-s lint:oxlint:fix",
+    "lint:oxlint": "oxlint",
+    "lint:oxlint:fix": "oxlint --fix",
+    "fmt": "run-s fmt:dprint",
+    "fmt:dprint": "dprint fmt",
+    "fmt:dprint:check": "dprint check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "dprint": "^0.55.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.8",
+    "npm-run-all2": "^9.0.2",
+    "oxlint": "^1.71.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
